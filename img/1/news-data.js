@@ -1,6 +1,62 @@
 var NEWS_DATA = {
   "SPY": [
     {
+      "title": "Buy Gold Now? What $1 Million In GLD Became",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/buy-gold-now-1-million-110457216.html",
+      "publisher": "Trefis",
+      "date": "2026-12-04T11:04:57",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/0f23c72b7307cf6e599013c12bc05b02.jpg"
+    },
+    {
+      "title": "Is The Stock Market Fall Over?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-fall-over-110040785.html",
+      "publisher": "Trefis",
+      "date": "2026-12-04T11:00:40",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/596daeb3b6f125225823741930ba5df4.jpg"
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055839508.html",
+      "publisher": "Benzinga Prediction Markets",
+      "date": "2026-12-04T05:58:39",
+      "thumbnail": "https://media.zenfs.com/en/benzinga_prediction_markets_613/19247e7c1837869608a790a77370caf5.jpg"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045124204.html",
+      "publisher": "Stocktwits",
+      "date": "2026-12-04T04:51:24",
+      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/bd68df8a0d372f225407cebe22424dbb.jpg"
+    },
+    {
+      "title": "Jensen Huang Told Lawmakers He Did Not Love Alleged Chinese Spy Alice Huang: ‘I’ve Told My Wife Everything’",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-lawmakers-did-015845588.html",
+      "publisher": "Benzinga",
+      "date": "2026-12-04T01:58:45",
+      "thumbnail": "https://media.zenfs.com/en/Benzinga/e511bd9cf32b9f8c01389be2f25d9f9f.jpg"
+    },
+    {
+      "title": "Trump Says Economy Roaring at ‘Red-Hot’ Pace: ‘Too Bad the Numbers Weren’t Announced Before the Election’",
+      "link": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html",
+      "publisher": "Benzinga",
+      "date": "2026-12-04T01:30:05",
+      "thumbnail": "https://media.zenfs.com/en/benzinga_79/d052e3346438a57b1e084dc3e6d05eac.jpg"
+    },
+    {
+      "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-higher-230827147.html",
+      "publisher": "Stocktwits",
+      "date": "2026-12-03T23:08:27",
+      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/0a23a5ec07523a337a5deaf5ac2ef45d.jpg_up.jpg"
+    },
+    {
+      "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/average-p-500-stock-6-222339008.html",
+      "publisher": "Motley Fool",
+      "date": "2026-12-03T22:23:39",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/fc0a018482d0309173afa246192d5985.jpg"
+    },
+    {
       "title": "23/5 Trading is here. I need a nap.",
       "link": "https://finance.yahoo.com/markets/options/articles/23-5-trading-nap-211829204.html",
       "publisher": "etf.com",
@@ -13,62 +69,6 @@ var NEWS_DATA = {
       "publisher": "International Business Times",
       "date": "2026-12-03T19:15:26",
       "thumbnail": "https://media.zenfs.com/en/international_business_times_990/cbf258c287972422872e112f3e42abb1.jpg"
-    },
-    {
-      "title": "Holding Nvidia At $152? Some Recoveries Took Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-nvidia-152-recoveries-took-154659834.html",
-      "publisher": "Trefis",
-      "date": "2026-12-03T15:46:59",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/7b8ba5f8e01958db6437cb65bb4f5e06.jpg"
-    },
-    {
-      "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-150135750.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-03T15:01:35",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/7f7c1838403d31509fb589fa0e926f9a"
-    },
-    {
-      "title": "Nvidia Employee Says Suspected Chinese Spy Wanted a Job At The Company, Contradicting Huang Before Congress: Lawmaker",
-      "link": "https://finance.yahoo.com/technology/articles/nvidia-employee-says-suspected-chinese-145028144.html",
-      "publisher": "International Business Times",
-      "date": "2026-12-03T14:50:28",
-      "thumbnail": "https://media.zenfs.com/en/international_business_times_990/210b6acb1d7f6571c07b2b0ab153d663.jpg"
-    },
-    {
-      "title": "Are Bonds The Real Fed Hike Risk For 60/40?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bonds-real-fed-hike-risk-144344562.html",
-      "publisher": "Trefis",
-      "date": "2026-12-03T14:43:44",
-      "thumbnail": ""
-    },
-    {
-      "title": "'The Spy Is Really One Of The Smallest Parts': Top Republican Accuses Trump Official Of Helping Nvidia Evade US Chip Export Controls.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/spy-really-one-smallest-parts-143221412.html",
-      "publisher": "International Business Times",
-      "date": "2026-12-03T14:32:21",
-      "thumbnail": "https://media.zenfs.com/en/international_business_times_990/fd154a55ed21517c3b9ca37e2e026c53.jpg"
-    },
-    {
-      "title": "QQQ Isn’t ‘the Nasdaq.’ Here’s What You Actually Own and Where It Fits in a Portfolio",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/qqq-isn-t-nasdaq-actually-143107831.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-03T14:31:07",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/50236dcc243100b96f33995bf0fbfa83.jpg"
-    },
-    {
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-03T14:04:53",
-      "thumbnail": ""
-    },
-    {
-      "title": "Realty Income Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $10,000 Has Grown in 10 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/realty-income-one-highest-yielding-130510329.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-03T13:05:10",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/ee440374deeaef978dc1161005cbf80c.jpg"
     }
   ],
   "BTCUSD": [
@@ -145,146 +145,146 @@ var NEWS_DATA = {
   ],
   "CLF": [
     {
-      "title": "TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html",
+      "title": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
+      "link": "https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html",
       "publisher": "MT Newswires",
-      "date": "2026-12-03T21:25:09",
+      "date": "2026-12-04T11:13:50",
       "thumbnail": ""
     },
     {
-      "title": "Suncor Energy Forecasts Record Production Levels For 2027, CA$12 Billion in Share Buybacks",
-      "link": "https://finance.yahoo.com/energy/articles/suncor-energy-forecasts-record-production-212237296.html",
+      "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
+      "link": "https://finance.yahoo.com/economy/articles/inflation-fell-8-times-gas-110040911.html",
+      "publisher": "Trefis",
+      "date": "2026-12-04T11:00:40",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/47586619e964b73f3e08ea46d64ee131.jpg"
+    },
+    {
+      "title": "Saturn Oil & Gas Inc. Announces Accretive Viking Light Oil Asset Acquisition and 2027 Guidance",
+      "link": "https://finance.yahoo.com/energy/articles/saturn-oil-gas-inc-announces-110000557.html",
+      "publisher": "TMX Newsfile",
+      "date": "2026-12-04T11:00:00",
+      "thumbnail": "https://media.zenfs.com/en/newsfile_64/07bb7b1fd6bd4239780ab8cad1b2f294.jpg"
+    },
+    {
+      "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+      "publisher": "Stocktwits",
+      "date": "2026-12-04T10:49:30",
+      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/2163259cfc8129547adbb82f899db9c9.jpg"
+    },
+    {
+      "title": "OpenAI Revenue Jitters Undercut Asian Stock Markets",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html",
       "publisher": "MT Newswires",
-      "date": "2026-12-03T21:22:37",
+      "date": "2026-12-04T10:41:37",
       "thumbnail": ""
     },
     {
-      "title": "How major US stock indexes fared Thursday 12/3/2026",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html",
-      "publisher": "Associated Press",
-      "date": "2026-12-03T21:20:14",
-      "thumbnail": ""
+      "title": "US oil majors move 2027 budgets abroad and back into frontier exploration",
+      "link": "https://finance.yahoo.com/energy/articles/us-oil-majors-move-2027-102124265.html",
+      "publisher": "IntelliNews",
+      "date": "2026-12-04T10:21:24",
+      "thumbnail": "https://media.zenfs.com/en/intellinews_516/b9064583d2d19e4f1abe7a26f6e3be61.png_up.jpg"
     },
     {
-      "title": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-211434758.html",
-      "publisher": "Simply Wall St.",
-      "date": "2026-12-03T21:14:34",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/6e523c30bf2871048b373ebb115d8cb7.jpg"
-    },
-    {
-      "title": "Sector Update: Energy Stocks Decline Late Afternoon",
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-205744183.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-03T20:57:44",
-      "thumbnail": ""
-    },
-    {
-      "title": "Sector Update: Energy",
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-204059383.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-03T20:40:59",
-      "thumbnail": ""
-    },
-    {
-      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks ",
-      "link": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html",
-      "publisher": "Reuters",
-      "date": "2026-12-03T20:39:24",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/cd09c09993fc7f04b71b1c173543b171.jpg_up.jpg"
-    },
-    {
-      "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html",
-      "publisher": "Investor's Business Daily",
-      "date": "2026-12-03T20:23:42",
-      "thumbnail": "https://media.zenfs.com/en/ibd.com/894d463280e53a6ddc463b2fc06cf949.jpg_up.jpg"
-    },
-    {
-      "title": "Crude Oil Settles Lower on Supply View",
-      "link": "https://finance.yahoo.com/m/d7a811bb-0edc-36da-8249-b41b80283d72/crude-oil-settles-lower-on.html",
+      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
+      "link": "https://finance.yahoo.com/m/ff9d243b-a9d7-3ae9-9bdf-fb073bc74fa6/global-bond-yields-fall-on.html",
       "publisher": "The Wall Street Journal",
-      "date": "2026-12-03T20:11:00",
-      "thumbnail": "https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg"
+      "date": "2026-12-04T10:02:00",
+      "thumbnail": "https://media.zenfs.com/en/wsj.com/5305c40bb401ebbe7b6f81721d070d5b.jpg_up.jpg"
     },
     {
-      "title": "BC-OILS",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019111.html",
-      "publisher": "Associated Press",
-      "date": "2026-12-03T20:00:19",
+      "title": "Oil Prices Extend Losses as Rising US Inventories Offset Middle East Supply Concerns",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-extend-losses-rising-094635391.html",
+      "publisher": "InvestorsHub",
+      "date": "2026-12-04T09:46:35",
+      "thumbnail": "https://media.zenfs.com/en/investorshub_458/fe5e65a8c5d06b86ea36231e8ac19772.jpg"
+    },
+    {
+      "title": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
+      "link": "https://finance.yahoo.com/energy/articles/india-gasoline-benchmark-falls-28-090000418.html",
+      "publisher": "Oilprice.com",
+      "date": "2026-12-04T09:00:00",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/235e05c96f2ada4b2d593ac99070a9b0.jpg_up.jpg"
+    },
+    {
+      "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html",
+      "publisher": "Investing.com",
+      "date": "2026-12-04T08:40:42",
       "thumbnail": ""
     }
   ],
   "GOLD": [
     {
-      "title": "Black Mammoth Metals Receives Final Drilling Approval for Coal Canyon Gold Property",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/black-mammoth-metals-receives-final-213150098.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-03T21:31:50",
+      "title": "‘Water or power might be next’: Doomsday preppers finalize plans as outages worsen — Generac CEO warns ‘plan ahead’",
+      "link": "https://finance.yahoo.com/markets/articles/water-power-might-next-doomsday-111500701.html",
+      "publisher": "Moneywise",
+      "date": "2026-12-04T11:15:00",
+      "thumbnail": "https://media.zenfs.com/en/moneywise_ecomm_711/5e9bb44bf28d73a94c472cf7dbb97953.jpg"
+    },
+    {
+      "title": "Gold Price Today: Gold Falls 2.23% on December 04, 2026",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-110908673.html",
+      "publisher": "USA TODAY",
+      "date": "2026-12-04T11:09:08",
+      "thumbnail": "https://media.zenfs.com/en/usa_today_money_325/a80435f851696fde5a7e4a7c8828fc20.png_up.jpg"
+    },
+    {
+      "title": "Buy Gold Now? What $1 Million In GLD Became",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/buy-gold-now-1-million-110457216.html",
+      "publisher": "Trefis",
+      "date": "2026-12-04T11:04:57",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/0f23c72b7307cf6e599013c12bc05b02.jpg"
+    },
+    {
+      "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare",
+      "link": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html",
+      "publisher": "Yahoo Finance",
+      "date": "2026-12-04T10:26:50",
+      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/2026-12/08cce520-9fde-4b23-a821-0894aad48e9b"
+    },
+    {
+      "title": "Zimbabwe’s central bank tops five-tonne gold target as ZiG reserves near $2bn",
+      "link": "https://finance.yahoo.com/economy/policy/articles/zimbabwe-central-bank-tops-five-102124480.html",
+      "publisher": "IntelliNews",
+      "date": "2026-12-04T10:21:24",
+      "thumbnail": "https://media.zenfs.com/en/intellinews_516/0fff1f3bef71d20111319b66b5ffce04.jpg_up.jpg"
+    },
+    {
+      "title": "West Red Lake Gold Mines Ltd (WRLGF) (Q3 2026) Earnings Call Highlights: Rowan Permitting ...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/west-red-lake-gold-mines-102022591.html",
+      "publisher": "GuruFocus.com",
+      "date": "2026-12-04T10:20:22",
       "thumbnail": ""
     },
     {
-      "title": "Stockworks Gold Completes Detailed Soil and Rock Geochemical Sampling Program at the Pirenopolis Gold Project, Brazil",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/stockworks-gold-completes-detailed-soil-213000411.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-03T21:30:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/c38ba0d98faf80a84b33cfd6b6958eb7.jpg"
+      "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html",
+      "publisher": "InvestorsHub",
+      "date": "2026-12-04T09:50:07",
+      "thumbnail": "https://media.zenfs.com/en/investorshub_458/14f5e80f79ec009ef5e75792bd9fdecd.jpg"
     },
     {
-      "title": "Fortune Bay Engages Minera IR for Investor Relations Services",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fortune-bay-engages-minera-ir-212900135.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-03T21:29:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/7c0daebab573a607223637e13b931f3b.jpg"
+      "title": "Sino Inno Lab and MASSPHOTON Lead the Industry: Deploying Advanced UVC-LED Air Disinfection Systems to Upgrade the Operational Environment at Hong Kong Gold Coast Hotel",
+      "link": "https://finance.yahoo.com/technology/articles/sino-inno-lab-massphoton-lead-093500052.html",
+      "publisher": "PR Newswire",
+      "date": "2026-12-04T09:35:00",
+      "thumbnail": "https://media.zenfs.com/en/prnewswire.com/4ee45cbed2ba122d1df2c74fec399fe5.jpg"
     },
     {
-      "title": "TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-03T21:25:09",
+      "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
+      "link": "https://finance.yahoo.com/m/eeb13a2e-dfbd-3640-8232-d2f14857127a/gold-futures-drop-on-stronger.html",
+      "publisher": "The Wall Street Journal",
+      "date": "2026-12-04T09:18:00",
+      "thumbnail": "https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg"
+    },
+    {
+      "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html",
+      "publisher": "Investing.com",
+      "date": "2026-12-04T08:40:42",
       "thumbnail": ""
-    },
-    {
-      "title": "Carlin Gold Announces Closing of Non-Brokered Private Placement for Gross Proceeds of C$23.1 Million",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/carlin-gold-announces-closing-non-210100643.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-03T21:01:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/85f988644c38dc4ba70d5fce08e44527.jpg"
-    },
-    {
-      "title": "Sloniger, Galvin tee up distressed Gold Coast Hilton for apartment conversion",
-      "link": "https://finance.yahoo.com/real-estate/articles/sloniger-galvin-tee-distressed-gold-210000567.html",
-      "publisher": "The Real Deal",
-      "date": "2026-12-03T21:00:00",
-      "thumbnail": "https://media.zenfs.com/en/the_real_deal_435/464d2265d485fdaa1e2696737f9b8c4c.jpg"
-    },
-    {
-      "title": "Thistle Resources draws Atrium Research's attention to Middle River expansion potential",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/thistle-resources-draws-atrium-researchs-204000764.html",
-      "publisher": "Proactive",
-      "date": "2026-12-03T20:40:00",
-      "thumbnail": "https://media.zenfs.com/en/proactive_us_504/c003d26f5dce39f829a0cb29880f40ad.jpg"
-    },
-    {
-      "title": "BC-Gold-Silver",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014294.html",
-      "publisher": "Associated Press",
-      "date": "2026-12-03T20:00:14",
-      "thumbnail": ""
-    },
-    {
-      "title": "GLENROSA GOLD MINING CORP. (FORMERLY THE EELLEET NETWORK CORP.) ANNOUNCES COMPLETION OF BUSINESS COMBINATION",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/glenrosa-gold-mining-corp-formerly-193800598.html",
-      "publisher": "CNW Group",
-      "date": "2026-12-03T19:38:00",
-      "thumbnail": "https://media.zenfs.com/en/cnwgroup.com/88f2725fed89b191506d2a35f7f2fea0.png"
-    },
-    {
-      "title": "GLENROSA GOLD MINING CORP. (FORMERLY THE EELLEET NETWORK CORP.) ANNOUNCES COMPLETION OF BUSINESS COMBINATION",
-      "link": "https://finance.yahoo.com/news/glenrosa-gold-mining-corp-formerly-193400491.html",
-      "publisher": "CNW Group",
-      "date": "2026-12-03T19:34:00",
-      "thumbnail": "https://media.zenfs.com/en/cnwgroup.com/88f2725fed89b191506d2a35f7f2fea0.png"
     }
   ],
   "NEM": [
