@@ -1,74 +1,74 @@
 var NEWS_DATA = {
   "SPY": [
     {
-      "title": "Doug Kass Turns Buyer Amid SPY And QQQ Selloff — Here’s Why Wall Street Hasn’t Given Up On A Santa Claus Rally",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/doug-kass-turns-buyer-amid-084534470.html",
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-gain-003419663.html",
       "publisher": "Stocktwits",
-      "date": "2026-12-16T08:45:34",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/742230eca7f3472696019171bd0b8f74.jpg"
+      "date": "2026-12-17T00:34:19",
+      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/976ccdc2c0086fa2d6bbd98c5641cd5f.jpg_up.jpg"
     },
     {
-      "title": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-etf-underrated-buy-065002615.html",
-      "publisher": "Motley Fool",
-      "date": "2026-12-16T06:50:02",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/412a8538166e8fb241bec9890bd94091.jpg"
+      "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-fighting-stay-positive-000749149.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-17T00:07:49",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/8daa078fade81d92f51e7aec1b41f295.jpg"
     },
     {
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045025457.html",
-      "publisher": "Stocktwits",
-      "date": "2026-12-16T04:50:25",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/23edb46fd141f1a549fd0aaa71c81678.jpg"
-    },
-    {
-      "title": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tom-sosnoff-says-20-years-023004731.html",
+      "title": "Tom Lee Says 'Sellers Have Already Sold' After Rare 50-Year Signal, Predicts 2027 Will Be 'Really Easy' for Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-sellers-already-223007099.html",
       "publisher": "Benzinga",
-      "date": "2026-12-16T02:30:04",
-      "thumbnail": "https://media.zenfs.com/en/benzinga_79/b2d41c509fd11ab1970a524a4b918b27.jpg"
+      "date": "2026-12-16T22:30:07",
+      "thumbnail": "https://media.zenfs.com/en/benzinga_79/c1310f7051b7a51050b6f4b50621f1c0.jpg"
     },
     {
-      "title": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/unusual-market-signal-recently-flashed-003702672.html",
+      "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
+      "link": "https://finance.yahoo.com/markets/options/articles/target-date-fund-gets-safer-222856866.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-16T00:37:02",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/c6aec1bd430c7d2a03ac7590008ecd9d.jpg"
+      "date": "2026-12-16T22:28:56",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/716583cce692c8b2d80ac02e150b9dff.jpg"
     },
     {
-      "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wsj-found-55-old-80-211946641.html",
+      "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need ‘Dry Powder’",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-down-nearly-9-month-220746701.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-15T21:19:46",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/1288f3a570425f91dbc5484eb53500dc"
+      "date": "2026-12-16T22:07:46",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/102ec559901a4c8c85a85b001255039e.jpg"
     },
     {
-      "title": "WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wsj-says-retirees-60-stocks-184139281.html",
+      "title": "If a Bear Market Comes, These Telecom Dividend Stocks Are the Safe Place to Be",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bear-market-comes-telecom-dividend-213048764.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-15T18:41:39",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/4ec3c5ade35087dbd0d9559aa10e2c50"
+      "date": "2026-12-16T21:30:48",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/11e417c98fc1730de319d7140d30dcc4.jpg"
     },
     {
-      "title": "SPY and BIL: Why This Simple 2-ETF Pair Beats Complexity",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/spy-bil-why-simple-2-183920472.html",
-      "publisher": "Barchart",
-      "date": "2026-12-15T18:39:20",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/fe08d02f287d28940013175aa432586f.jpg"
-    },
-    {
-      "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street’s AI Obsession to Thank.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/etf-crushing-p-500-nearly-164831942.html",
+      "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-one-stock-retirees-never-203748317.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-15T16:48:31",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/1b23f8124cde083e63286e1465c37ae7"
+      "date": "2026-12-16T20:37:48",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/01eb72c552c9d22fe45001e97d59fcc6.jpg"
     },
     {
-      "title": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-fell-1-1-164334192.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-15T16:43:34",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/5569778fec13aceac0a0181a687018e0.jpg"
+      "title": "Is $75 Trillion In Stocks Too Much?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/75-trillion-stocks-too-much-181831437.html",
+      "publisher": "Trefis",
+      "date": "2026-12-16T20:22:46",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/a9fbe6d9120decf997e339ce82df8aba.jpg"
+    },
+    {
+      "title": "Zoom +645%, Peloton +531%, GameStop +1,745%: 5 Stocks That Could Be The Next Fad",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zoom-645-peloton-531-gamestop-181356193.html",
+      "publisher": "Trefis",
+      "date": "2026-12-16T20:17:42",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/fca4c964aba8ff93135f13f6c96ebb12.jpg"
+    },
+    {
+      "title": "Leaving Your Kids A $3.6 Million IRA? Up To $1.3 Million Goes To Tax",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/leaving-kids-3-6-million-181039217.html",
+      "publisher": "Trefis",
+      "date": "2026-12-16T20:13:30",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/2177b737d906de75925ab7b8552562b4.jpg"
     }
   ],
   "BTCUSD": [
@@ -145,135 +145,156 @@ var NEWS_DATA = {
   ],
   "CLF": [
     {
-      "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-wall-street-090702845.html",
-      "publisher": "Stocktwits",
-      "date": "2026-12-16T09:07:02",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/876a3d9b0813840f209d5bcc5f72bdf9.jpg"
-    },
-    {
-      "title": "Japan's MOL expects war-inflated crude tanker rates to last into 2027",
-      "link": "https://finance.yahoo.com/energy/articles/japans-mol-expects-war-inflated-090644354.html",
-      "publisher": "IntelliNews",
-      "date": "2026-12-16T09:06:44",
-      "thumbnail": "https://media.zenfs.com/en/intellinews_516/7c5e29299b25671ae342ce72904794d3.jpg"
-    },
-    {
-      "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
-      "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
       "publisher": "Reuters",
-      "date": "2026-12-16T08:42:41",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/00a1d3e010c91a5535325a0edfbd2ed6.jpg_up.jpg"
+      "date": "2026-12-17T01:28:01",
+      "thumbnail": "https://media.zenfs.com/en/reuters.com/802b6781040db60db51f66b78037c6d0.jpg_up.jpg"
     },
     {
-      "title": "French 10-Year OAT Yield Edges Lower, Euro Little Moved After PMI Data",
-      "link": "https://finance.yahoo.com/m/312df147-8af7-3ebf-ac2a-123b2f076e42/french-10-year-oat-yield.html",
-      "publisher": "The Wall Street Journal",
-      "date": "2026-12-16T08:34:00",
-      "thumbnail": "https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg"
+      "title": "Did Analyst Coverage Just Shift HF Sinclair (DINO) Investment Narrative?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-analyst-coverage-just-shift-011945475.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-17T01:19:45",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f944da040d1a47f679c513deb1c42d61.jpg"
     },
     {
-      "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
-      "link": "https://finance.yahoo.com/m/f8321d00-80db-3621-b80d-d5e83fb65f9c/bank-indonesia-tightens-again.html",
-      "publisher": "The Wall Street Journal",
-      "date": "2026-12-16T07:44:00",
-      "thumbnail": "https://media.zenfs.com/en/wsj.com/f6b1efd55a4545069e08af40ed3847a5.jpg_up.jpg"
+      "title": "Murphy Oil (MUR) Stock Sees Modest Fair Value Cut As Analysts Split On 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/murphy-oil-mur-stock-sees-011239754.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-17T01:12:39",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/04f4d884213644d02409dfe16895b12d.jpg"
     },
     {
-      "title": "Oil rebounds on US inventory draw, shipping tensions",
-      "link": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
-      "publisher": "Reuters",
-      "date": "2026-12-16T07:43:08",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/35f57abf2418e8df738f78e119eb7f7e.jpg_up.jpg"
+      "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+      "link": "https://finance.yahoo.com/economy/articles/doubling-oil-exports-could-add-010000749.html",
+      "publisher": "Oilprice.com",
+      "date": "2026-12-17T01:00:00",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/b47a58b4ed03996a2b276b7f55f5e2f9.jpg"
     },
     {
-      "title": "UK inflation holds steady, keeping BoE rate hike odds in focus",
-      "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-holds-3-6-074010468.html",
+      "title": "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw",
+      "link": "https://finance.yahoo.com/energy/articles/oil-extends-climb-iran-shipping-005148662.html",
       "publisher": "Investing.com",
-      "date": "2026-12-16T07:40:10",
+      "date": "2026-12-17T00:51:48",
       "thumbnail": ""
     },
     {
-      "title": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
-      "link": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html",
+      "title": "10 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+      "link": "https://finance.yahoo.com/energy/articles/10-energy-stocks-hedge-funds-004435574.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-17T00:44:35",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/479164e31ccff06f5817b6266e5eddcc.jpg"
+    },
+    {
+      "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+      "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-17T00:43:49",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/479164e31ccff06f5817b6266e5eddcc.jpg"
+    },
+    {
+      "title": "Repsol, ONGC, Reliance take equal stakes in Venezuela oil venture",
+      "link": "https://finance.yahoo.com/energy/articles/repsol-ongc-reliance-equal-stakes-003615994.html",
+      "publisher": "IntelliNews",
+      "date": "2026-12-17T00:36:15",
+      "thumbnail": "https://media.zenfs.com/en/intellinews_516/51cc787f1e81d22f651c8679bd39db38_up.jpg"
+    },
+    {
+      "title": "Six Weeks That Will Decide Namibia's Oil Future",
+      "link": "https://finance.yahoo.com/energy/articles/six-weeks-decide-namibias-oil-000000951.html",
       "publisher": "Oilprice.com",
-      "date": "2026-12-16T07:30:00",
-      "thumbnail": "https://media.zenfs.com/en/oilprice.com/7ec26e6ed3c1c98cbcd7720bcf5c3c58.jpg_up.jpg"
+      "date": "2026-12-17T00:00:00",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/427133176fb5e285bbccef91c89fa24e.jpg_up.jpg"
     },
     {
-      "title": "Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html",
-      "publisher": "Bloomberg",
-      "date": "2026-12-16T06:20:51",
-      "thumbnail": "https://media.zenfs.com/en/bloomberg_holding_pen_162/0ac28edf7e9948fb96739bf29e46a6d7.jpg"
-    },
-    {
-      "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
-      "link": "https://finance.yahoo.com/energy/articles/midweek-oil-wrap-brent-tumbles-055623151.html",
-      "publisher": "Stocktwits",
-      "date": "2026-12-16T05:56:23",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/e9d90fe08bb26c61cec646b515e279da"
+      "title": "Value Stock Call Could Reframe Permian Resources Stock (PR)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/value-stock-call-could-reframe-231859312.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-16T23:18:59",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/04f4d884213644d02409dfe16895b12d.jpg"
     }
   ],
   "GOLD": [
     {
-      "title": "Robert Kiyosaki's New Doomsday Call Backfires as Critics Ask Where the Crash Is",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/robert-kiyosakis-doomsday-call-backfires-092454578.html",
-      "publisher": "BeInCrypto",
-      "date": "2026-12-16T09:24:54",
-      "thumbnail": "https://media.zenfs.com/en/beincrypto_us_662/fede4c88b337692b272225c581f7534a.jpg"
-    },
-    {
-      "title": "Are precious metals poised for another rally? BTIG points to two key signals",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/precious-metals-poised-another-rally-082948388.html",
+      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-stronger-dollar-022859606.html",
       "publisher": "Investing.com",
-      "date": "2026-12-16T08:29:48",
+      "date": "2026-12-17T02:28:59",
       "thumbnail": ""
     },
     {
-      "title": "Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets",
-      "link": "https://finance.yahoo.com/m/b8e01c8c-ee1b-3d5a-b06e-8ef76d2a505a/gold-down-more-than-1%25-on.html",
+      "title": "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold’s Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/65-old-retiree-250-000-014100853.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-17T01:41:00",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/39039e7eb4ff51b4cbb8c2a74d159774.jpg"
+    },
+    {
+      "title": "Gold Rises in Likely Technical Rebound",
+      "link": "https://finance.yahoo.com/m/83cf42c3-5721-3791-bcb2-356b81199a25/gold-rises-in-likely.html",
       "publisher": "The Wall Street Journal",
-      "date": "2026-12-16T08:29:00",
+      "date": "2026-12-17T01:27:00",
       "thumbnail": "https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg"
     },
     {
-      "title": "Forrestania’s Edna May plant transitions from commissioning to ramp-up",
-      "link": "https://finance.yahoo.com/news/forrestania-edna-may-plant-transitions-070257776.html",
-      "publisher": "Mining Technology",
-      "date": "2026-12-16T07:02:57",
-      "thumbnail": "https://media.zenfs.com/en/mining_technology_700/f1c08eeda926a716bbc96aca025081fc.jpg"
+      "title": "On Aug. 15, 1971, Gold’s Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/aug-15-1971-gold-official-000800534.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-17T00:08:00",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/39039e7eb4ff51b4cbb8c2a74d159774.jpg"
     },
     {
-      "title": "Can You Get a Gold Loan Against Hallmarked and Non-Hallmarked Gold Jewellery?",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-loan-against-hallmarked-non-063500167.html",
-      "publisher": "ACCESS Newswire",
-      "date": "2026-12-16T06:35:00",
-      "thumbnail": "https://media.zenfs.com/en/accesswire.ca/5ffbcd316b32887e41a4395bf42de98a.jpg_up.jpg"
+      "title": "AuMEGA Metals targets gold growth with 7,500-metre Newfoundland drill campaign",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/aumega-metals-targets-gold-growth-233600475.html",
+      "publisher": "Proactive",
+      "date": "2026-12-16T23:36:00",
+      "thumbnail": "https://media.zenfs.com/en/proactive_us_504/40713fa4ca5cf5da24bd4c32898823fe.jpg"
     },
     {
-      "title": "Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html",
-      "publisher": "Bloomberg",
-      "date": "2026-12-16T06:20:51",
-      "thumbnail": "https://media.zenfs.com/en/bloomberg_holding_pen_162/0ac28edf7e9948fb96739bf29e46a6d7.jpg"
+      "title": "Peter Schiff warns Bitcoin could crash to $25,000",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/peter-schiff-warns-bitcoin-could-232300699.html",
+      "publisher": "TheStreet",
+      "date": "2026-12-16T23:23:00",
+      "thumbnail": "https://media.zenfs.com/en/thestreet_881/08f058abc2a2ab33a09185c73546741e.jpg"
     },
     {
-      "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bloomberg-says-longtime-bitcoin-believers-050323085.html",
-      "publisher": "BeInCrypto",
-      "date": "2026-12-16T05:03:23",
-      "thumbnail": "https://media.zenfs.com/en/beincrypto_us_662/963e366eefda26649e76c1c042d9471f.jpg"
+      "title": "Novo Resources gears up for Pilbara gold drilling as Wyloo delivers high-grade antimony results",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/novo-resources-gears-pilbara-gold-231300688.html",
+      "publisher": "Proactive",
+      "date": "2026-12-16T23:13:00",
+      "thumbnail": "https://media.zenfs.com/en/proactive_us_504/ee9e8908e07340cbb814ab6b639fa8f6.jpg"
     },
     {
-      "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html",
-      "publisher": "Investing.com",
-      "date": "2026-12-16T04:29:47",
-      "thumbnail": ""
+      "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Closing of $10M Subscription Receipt Financing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/white-gold-corp-w2-critical-230700320.html",
+      "publisher": "TMX Newsfile",
+      "date": "2026-12-16T23:07:00",
+      "thumbnail": "https://media.zenfs.com/en/newsfile_64/9a838af34380922e0903ab4c3d7e03ed.jpg"
+    },
+    {
+      "title": "White Gold Corp. and W2 Critical Minerals Corp. Announce Closing of $10M Subscription Receipt Financing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/white-gold-corp-w2-critical-230700680.html",
+      "publisher": "TMX Newsfile",
+      "date": "2026-12-16T23:07:00",
+      "thumbnail": "https://media.zenfs.com/en/newsfile_64/2434b8117be61364aec3fd65d1116aec.jpg"
     }
   ],
   "NEM": [
+    {
+      "title": "Westgold Appoints David Gollan as Independent Non-Executive Director",
+      "link": "https://finance.yahoo.com/technology/articles/westgold-appoints-david-gollan-independent-024100921.html",
+      "publisher": "CNW Group",
+      "date": "2026-12-17T02:41:00",
+      "thumbnail": "https://media.zenfs.com/en/cnwgroup.com/3390e82a0e8f3a7ab3298403342f5ee7.jpg"
+    },
+    {
+      "title": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/newmonts-strong-liquidity-unlock-growth-121400209.html",
+      "publisher": "Zacks",
+      "date": "2026-12-16T12:14:00",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/aaa340faeefa7ee40b3aaf505e5e01be.jpg_up.jpg"
+    },
     {
       "title": "Centurion Executes Definitive Agreement to Acquire the Brothers Gold Project, Suriname",
       "link": "https://finance.yahoo.com/markets/commodities/articles/centurion-executes-definitive-agreement-acquire-220000328.html",
@@ -329,20 +350,6 @@ var NEWS_DATA = {
       "publisher": "Simply Wall St.",
       "date": "2026-12-12T02:14:08",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/3c92873a0cb2d291be8fc4410fccde43.jpg"
-    },
-    {
-      "title": "Gold Isn't Following the Fed's Playbook—and These 4 Stocks Could Benefit",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-isnt-following-feds-playbook-160500171.html",
-      "publisher": "MarketBeat",
-      "date": "2026-12-11T16:05:00",
-      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/40be5171f3f0f726d288c83f35dd036b.png_up.jpg"
-    },
-    {
-      "title": "Newmont Corporation (NEM) Is a Trending Stock: Facts to Know Before Betting on It",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-corporation-nem-trending-stock-130004368.html",
-      "publisher": "Zacks",
-      "date": "2026-12-11T13:00:04",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/03fca48475577988aa4e0db94f484b4e.jpg_up.jpg"
     }
   ]
 };
