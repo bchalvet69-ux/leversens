@@ -1,6 +1,48 @@
 var NEWS_DATA = {
   "SPY": [
     {
+      "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/harry-markowitz-win-nobel-prize-205903848.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-25T20:59:03",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/ff4b031608dd59443956de153ec13a17.jpg"
+    },
+    {
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "link": "https://finance.yahoo.com/markets/options/articles/vix-just-fell-59-five-203244476.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-25T20:32:44",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/e54f8d9b7ee064bf0f70767e74005f4d.jpg"
+    },
+    {
+      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strategist-warns-p-500-could-183233483.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-25T18:32:33",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/7596facce1661a96d183b8a169076e63"
+    },
+    {
+      "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/quit-38-1991-500-000-164804689.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-25T16:48:04",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9edad0803b0c0ed4c264f3f40fd5c28e"
+    },
+    {
+      "title": "5 Stocks That Historically Rally After Christmas",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-historically-rally-christmas-163257454.html",
+      "publisher": "BeInCrypto",
+      "date": "2026-12-25T16:32:57",
+      "thumbnail": "https://media.zenfs.com/en/beincrypto_us_662/ac1bca9b1d3ef038628f5cbdd9b9ebb9.jpg"
+    },
+    {
+      "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-dip-lam-research-59-133604888.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-25T13:36:04",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/92fab0789617a5a79fe1369db84ef6bf.jpg"
+    },
+    {
       "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
       "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-gains-second-straight-234801260.html",
       "publisher": "Stocktwits",
@@ -27,48 +69,6 @@ var NEWS_DATA = {
       "publisher": "etf.com",
       "date": "2026-12-24T15:45:17",
       "thumbnail": "https://media.zenfs.com/en/indexuniverse.com/fc9931f1514ca3ddd8961984a5435df6.png_up.jpg"
-    },
-    {
-      "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/down-2026-dividend-king-setup-154433156.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-24T15:44:33",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/6c3de85262fc5807c7a54f3bb1c0bcbc.jpg"
-    },
-    {
-      "title": "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That’s After a 30% Drop in Seven Weeks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/every-1-000-put-williams-143811322.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-24T14:38:11",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/38026986148bae35d3b49d5f559dbded.jpg"
-    },
-    {
-      "title": "Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-holiday-shortened-141511313.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-24T14:15:11",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/2ad9d9129f441f3f93be587b827c512b.jpg"
-    },
-    {
-      "title": "Will The Santa Claus Rally Save 2027?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-save-2027-133604429.html",
-      "publisher": "Trefis",
-      "date": "2026-12-24T13:36:04",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/5be5eb2137422aaf9037351524517def.jpg"
-    },
-    {
-      "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-24T13:26:45",
-      "thumbnail": ""
-    },
-    {
-      "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China",
-      "link": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-rate-hikes-121347410.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-24T12:13:47",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/2ba11cac658f96f52fcfc110884935ab.jpg"
     }
   ],
   "BTCUSD": [
@@ -145,142 +145,163 @@ var NEWS_DATA = {
   ],
   "CLF": [
     {
-      "title": "Investors feel holiday cheer, but how long will the good times last?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-feel-holiday-cheer-long-164402258.html",
-      "publisher": "CBS News",
-      "date": "2026-12-24T21:39:35",
-      "thumbnail": "https://media.zenfs.com/en/cbs_news_897/e5c6b58909e0df5a3302082e10d31d08.jpg"
+      "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "link": "https://finance.yahoo.com/energy/articles/nigeria-become-oil-powerhouse-clean-200000833.html",
+      "publisher": "Oilprice.com",
+      "date": "2026-12-25T20:00:00",
+      "thumbnail": "https://media.zenfs.com/en/oilprice.com/8dd0bc2493c193f8a2d0332f5b71df32.jpg_up.jpg"
     },
     {
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "link": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html",
-      "publisher": "Reuters",
-      "date": "2026-12-24T20:00:58",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/0176ff8ac700767f8d87419ec69227a8.jpg_up.jpg"
+      "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heading-worst-since-2013-152000475.html",
+      "publisher": "MarketBeat",
+      "date": "2026-12-25T15:20:00",
+      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/f2fece5d8abe6c15a3f3ad55b524e8cc.png_up.jpg"
     },
     {
-      "title": "BC-OILS",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016009.html",
-      "publisher": "Associated Press",
-      "date": "2026-12-24T20:00:16",
-      "thumbnail": ""
+      "title": "Strong Earnings Report Lifted Natera (NTRA) in Q3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-report-lifted-natera-150632681.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T15:06:32",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/e2c8d56407982664d50eefa8b37cecd9.jpg"
     },
     {
-      "title": "Dollar Slips as Stocks Rally and Crude Prices Fall",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-slips-stocks-rally-crude-195730025.html",
-      "publisher": "Barchart",
-      "date": "2026-12-24T19:57:30",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/23377ff3d8976e5204c5ede618c2a9da.jpg"
+      "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T15:04:08",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/041922c0ba4fdf95099b81c56134872f.jpg"
     },
     {
-      "title": "Easing Supply Concerns Knock Crude Oil Prices Lower",
-      "link": "https://finance.yahoo.com/energy/articles/easing-supply-concerns-knock-crude-194335335.html",
-      "publisher": "Barchart",
-      "date": "2026-12-24T19:43:35",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/268aaebfc7374268d36f00d2946a3bb0.jpg"
+      "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T15:01:26",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/eb11909b1978a4f5922b121c72239af5.jpg"
     },
     {
-      "title": "Crescent Energy or Enterprise Products: The One Dividend Stock I’d Hold for the Next 10 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/crescent-energy-enterprise-products-one-183708626.html",
-      "publisher": "TIKR",
-      "date": "2026-12-24T18:37:08",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/5b1c881a667ac4ab455e330b5a53607e"
+      "title": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T14:58:48",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/eb11909b1978a4f5922b121c72239af5.jpg"
     },
     {
-      "title": "How major US stock indexes fared Thursday 12/24/2026",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
-      "publisher": "Associated Press",
-      "date": "2026-12-24T18:26:48",
-      "thumbnail": ""
+      "title": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T14:52:02",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/eb11909b1978a4f5922b121c72239af5.jpg"
     },
     {
-      "title": "Update: US Equity Indexes End Higher as China Trade Truce Extension Fuels Christmas Rally",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-181839156.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-24T18:18:39",
-      "thumbnail": ""
+      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T14:50:45",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/041922c0ba4fdf95099b81c56134872f.jpg"
     },
     {
-      "title": "Newell Brands or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/newell-brands-chevron-one-dividend-180709856.html",
-      "publisher": "TIKR",
-      "date": "2026-12-24T18:07:09",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/f010eb261ffaecfb7f5916d9ecd4f9e6"
+      "title": "Here’s What Supports Intercontinental Exchange (ICE) in Q3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/supports-intercontinental-exchange-ice-q3-142815250.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T14:28:15",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/84efc8e3a29cbc288bdb8dc793a14ea8.jpg"
+    },
+    {
+      "title": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
+      "link": "https://finance.yahoo.com/healthcare/articles/astrazeneca-azn-broad-r-d-142024199.html",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-25T14:20:24",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/eb11909b1978a4f5922b121c72239af5.jpg"
     }
   ],
   "GOLD": [
     {
-      "title": "IAMGOLD (TSX:IMG) Stock Fair Value Edges Lower After Cote Gold Driven Analyst Revisions",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/iamgold-tsx-img-stock-fair-011023297.html",
-      "publisher": "Simply Wall St.",
-      "date": "2026-12-25T01:10:23",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/a804a82b740daf6b6ceae753a2922fc3.jpg"
-    },
-    {
-      "title": "Should Bigger Gold Reserves Require Action From Resolute Mining (ASX:RSG) Investors?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bigger-gold-reserves-require-action-001058204.html",
-      "publisher": "Simply Wall St.",
-      "date": "2026-12-25T00:10:58",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg"
-    },
-    {
-      "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/62-old-retiree-lost-80-235300351.html",
+      "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/30-old-put-10-000-233800670.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-24T23:53:00",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/5fcce6f9f8c72b1f198c46ce1b807494.jpg"
+      "date": "2026-12-25T23:38:00",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/8d01e0e660e611edfe9c5f7ea37fd592.jpg"
     },
     {
-      "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
-      "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html",
-      "publisher": "CNW Group",
-      "date": "2026-12-24T22:39:00",
-      "thumbnail": "https://media.zenfs.com/en/cnwgroup.com/b95adf53a7aa2c4a79b1a81253b20421.jpg"
+      "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heading-worst-since-2013-152000475.html",
+      "publisher": "MarketBeat",
+      "date": "2026-12-25T15:20:00",
+      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/f2fece5d8abe6c15a3f3ad55b524e8cc.png_up.jpg"
     },
     {
-      "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/1911-gold-enters-us-10-223900920.html",
-      "publisher": "PR Newswire",
-      "date": "2026-12-24T22:39:00",
-      "thumbnail": "https://media.zenfs.com/en/prnewswire.com/b95adf53a7aa2c4a79b1a81253b20421.jpg"
+      "title": "A Grandparent’s Guide to Giving Gold: Coins, ETF Shares or Nothing at All",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/grandparent-guide-giving-gold-coins-150049037.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-25T15:00:49",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/4f057de03c8b5943c0654c03df36b6b9"
     },
     {
-      "title": "Western Gold Closes $1.56 Million First Tranche of Private Placement and Increases Placement to $2.7 Million",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/western-gold-closes-1-56-220000599.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-24T22:00:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/e5cb2119a40c89d94bf2b590d463928d.jpg"
+      "title": "Gold Is Below $4,000 per Ounce Heading Into 2027. Should You Buy the SPDR Gold ETF Right Now?",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-below-4-000-per-135102170.html",
+      "publisher": "Motley Fool",
+      "date": "2026-12-25T13:51:02",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/ce42aace1479f09e019cec14073334d8.jpg"
     },
     {
-      "title": "FireFox Gold Closes First Tranche of Non-Brokered Private Placement",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/firefox-gold-closes-first-tranche-210000255.html",
-      "publisher": "ACCESS Newswire",
-      "date": "2026-12-24T21:00:00",
-      "thumbnail": "https://media.zenfs.com/en/accesswire.ca/050af1ca845b0603a981a68349414acd.png"
+      "title": "If you invested $1,000 in Bitcoin, gold last Christmas, here’s what it’s worth today",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/invested-1-000-bitcoin-gold-133753864.html",
+      "publisher": "TheStreet",
+      "date": "2026-12-25T13:37:53",
+      "thumbnail": "https://media.zenfs.com/en/thestreet_881/b16fab6dd94503f0404d05305465a741.jpg"
     },
     {
-      "title": "BC-Gold-Silver",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013324.html",
-      "publisher": "Associated Press",
-      "date": "2026-12-24T20:00:13",
-      "thumbnail": ""
+      "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/big-tech-nearly-doubled-capital-123201813.html",
+      "publisher": "International Business Times",
+      "date": "2026-12-25T12:32:01",
+      "thumbnail": "https://media.zenfs.com/en/international_business_times_990/3cf02dc7066e005c65a9cdc262cf3ae0.jpg"
     },
     {
-      "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-stocks-investors-screening-newmont-191320039.html",
+      "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-softer-dollar-3-funds-120912193.html",
       "publisher": "Simply Wall St.",
-      "date": "2026-12-24T19:13:20",
+      "date": "2026-12-25T12:09:12",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/05b2f4551ab73ea67b15e17c10719313.jpg"
+    },
+    {
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/10-000-savings-account-earned-111101145.html",
+      "publisher": "International Business Times",
+      "date": "2026-12-25T11:11:01",
+      "thumbnail": "https://media.zenfs.com/en/international_business_times_990/01c17d1445eef2649e4a39241243c18c.jpg"
+    },
+    {
+      "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-could-63-overvalued-070908295.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-25T07:09:08",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/3c92873a0cb2d291be8fc4410fccde43.jpg"
     },
     {
-      "title": "Gold Strike Announces Closing of Private Placement, Led by Recently Appointed Chairman of the Board",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/gold-strike-announces-closing-private-190200686.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-24T19:02:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/daf873b87f43d18959d18613fc406cff.jpg"
+      "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-25T05:11:40",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/3c92873a0cb2d291be8fc4410fccde43.jpg"
     }
   ],
   "NEM": [
+    {
+      "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-could-63-overvalued-070908295.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-25T07:09:08",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/3c92873a0cb2d291be8fc4410fccde43.jpg"
+    },
+    {
+      "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-25T05:11:40",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/3c92873a0cb2d291be8fc4410fccde43.jpg"
+    },
     {
       "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
       "link": "https://finance.yahoo.com/markets/commodities/articles/gold-stocks-investors-screening-newmont-191320039.html",
@@ -336,20 +357,6 @@ var NEWS_DATA = {
       "publisher": "Zacks",
       "date": "2026-12-22T13:00:04",
       "thumbnail": "https://media.zenfs.com/en/zacks.com/2f0d6efdd8740952a371c97ddea6e926.jpg_up.jpg"
-    },
-    {
-      "title": "Mining stocks outlook for 2027: Kinross Gold leads on valuation",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/mining-stocks-outlook-2027-kinross-212609556.html",
-      "publisher": "Investing.com",
-      "date": "2026-12-21T21:26:09",
-      "thumbnail": ""
-    },
-    {
-      "title": "XLB: No Five-Year Win Over The Market Since 2009",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/xlb-no-five-win-over-193011110.html",
-      "publisher": "Trefis",
-      "date": "2026-12-21T19:30:11",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/d24cdf0225172e891be68f6037b392a4.jpg"
     }
   ]
 };
