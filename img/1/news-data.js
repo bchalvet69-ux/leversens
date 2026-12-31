@@ -1,74 +1,74 @@
 var NEWS_DATA = {
   "SPY": [
     {
-      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html",
+      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
       "publisher": "Stocktwits",
-      "date": "2026-12-29T22:53:25",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/18e63a504d02822193c26b0f7840a2a1.jpg"
+      "date": "2026-12-30T23:51:20",
+      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/6b667afe09c16d7f5ad86b465fd24278.jpg"
     },
     {
-      "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-curse-2026-members-213232405.html",
+      "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/baidu-stock-trades-less-net-213235597.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T21:32:32",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/29601f26bc00e50ec8cf2330f9054a63.jpg"
+      "date": "2026-12-30T21:32:35",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/bbe5932e7d850e31cff686bf862dd165"
     },
     {
-      "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/long-comeback-1-000-harley-192818049.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T19:28:18",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/822eb3bb85432d4634be388e10b17820.jpg"
-    },
-    {
-      "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-turned-1-000-more-184702793.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T18:47:02",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/b855ebae069737ab317b4e40846ddb89.jpg"
-    },
-    {
-      "title": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/southwest-airlines-gone-nowhere-decade-183720653.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T18:37:20",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/30c59ad733d0fdfebd1a32d2b05bff93.jpg"
-    },
-    {
-      "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elliott-wanted-break-phillips-66-164227608.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T16:42:27",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/2a2f8c9d3a2ad3d7bfc30f6211f2f7d1.jpg"
-    },
-    {
-      "title": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
-      "link": "https://finance.yahoo.com/healthcare/articles/mercks-cancer-drug-loses-patent-163506369.html",
+      "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-ending-2026-5-203503539.html",
       "publisher": "Trefis",
-      "date": "2026-12-29T16:35:06",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/359993719bdcd92c79ccd70d9f65dd5d.jpg"
+      "date": "2026-12-30T20:35:03",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/910c7ce0ab47ef889fed24e20c267a66.jpg"
     },
     {
-      "title": "MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-stock-42-off-high-161233680.html",
+      "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-cutting-memory-stocks-one-203227432.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T16:12:33",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/b191918a73e0461c48e981b9480773e5"
+      "date": "2026-12-30T20:32:27",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/e47ddb2352b04fa7c2259de42e39dd2c.jpg"
     },
     {
-      "title": "Case-Shiller Moderates, and Notes on Export Controls Act",
-      "link": "https://finance.yahoo.com/real-estate/articles/case-shiller-moderates-notes-export-143300409.html",
-      "publisher": "Zacks",
-      "date": "2026-12-29T14:33:00",
-      "thumbnail": ""
+      "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+      "link": "https://finance.yahoo.com/small-business/articles/borrowing-mistakes-rarest-around-53-203055681.html",
+      "publisher": "Trefis",
+      "date": "2026-12-30T20:30:55",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/c2c3dd69105bff8260fdebdf54d19962.jpg"
     },
     {
-      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-142857506.html",
+      "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T14:28:57",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/da9498c80682fe7d26afc63dddab4282.jpg"
+      "date": "2026-12-30T18:17:39",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/730be659861b0f16f8cd20a8d93562d0.jpg"
+    },
+    {
+      "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-20-billion-backlog-worst-180207197.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-30T18:02:07",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/096a59cae9061659929b2e6a82a4e047"
+    },
+    {
+      "title": "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/45-years-history-shows-almost-175001877.html",
+      "publisher": "Motley Fool",
+      "date": "2026-12-30T17:50:01",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/f14193f9bb262cfafd499e2541883470.jpg"
+    },
+    {
+      "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-p-500-consumer-staples-165649226.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-30T16:56:49",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/944d085ad5c67099b9e0907afb73ce66.jpg"
+    },
+    {
+      "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hormel-second-highest-yielding-dividend-163042776.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-30T16:30:42",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/3b6bb9d61dc37a16c1576e5c56339841.jpg"
     }
   ],
   "BTCUSD": [
@@ -145,149 +145,149 @@ var NEWS_DATA = {
   ],
   "CLF": [
     {
-      "title": "XOM Stock Heads For Best Year Since 2022 — Why This Analyst Cut Its Price Target",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/xom-stock-heads-best-since-022528304.html",
-      "publisher": "Stocktwits",
-      "date": "2026-12-30T02:25:28",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/31c317fd9d72c6ffe4fe5ed8690d4072"
-    },
-    {
-      "title": "Valero Energy (VLO) Leans On Complex Refineries, Is It Still Undervalued?",
-      "link": "https://finance.yahoo.com/energy/articles/valero-energy-vlo-leans-complex-021042762.html",
-      "publisher": "Simply Wall St.",
-      "date": "2026-12-30T02:10:42",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/ce42d74b5a74dffec0b84b8d1a8ef931.jpg"
-    },
-    {
-      "title": "South Korea's KOSPI gains as investors ignore US strikes on Cuba",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/south-koreas-kospi-gains-investors-013619610.html",
-      "publisher": "IntelliNews",
-      "date": "2026-12-30T01:36:19",
-      "thumbnail": "https://media.zenfs.com/en/intellinews_516/f81e2cfd4d9493b0ef60a2769c5a4170"
-    },
-    {
-      "title": "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
-      "link": "https://finance.yahoo.com/energy/articles/oil-falls-us-stockpile-build-012933343.html",
+      "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses",
+      "link": "https://finance.yahoo.com/energy/articles/brent-wti-set-biggest-annual-013449241.html",
       "publisher": "Investing.com",
-      "date": "2026-12-30T01:29:33",
+      "date": "2026-12-31T01:34:49",
       "thumbnail": ""
     },
     {
-      "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/toyota-could-challenge-gm-us-002053444.html",
-      "publisher": "Stocktwits",
-      "date": "2026-12-30T00:20:53",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/a8c058e32a08690969b068f58b95c8e1.jpg"
+      "title": "Oil royalty company unveils $250 million buyback after major overhaul",
+      "link": "https://finance.yahoo.com/energy/articles/oil-royalty-company-unveils-250-003700013.html",
+      "publisher": "TheStreet",
+      "date": "2026-12-31T00:37:00",
+      "thumbnail": "https://media.zenfs.com/en/thestreet_881/abafc5b7483b2823c0a670180ee6b07d.jpg"
     },
     {
-      "title": "How Many Shares of Murphy Oil, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-murphy-oil-devon-000246658.html",
-      "publisher": "TIKR",
-      "date": "2026-12-30T00:02:46",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/4c8d6d50dcdfe543641e8ab108cf45f8"
-    },
-    {
-      "title": "Did Pipeline And Carbon Storage Plans Just Shift Suncor's (TSX:SU) Investment Narrative?",
-      "link": "https://finance.yahoo.com/energy/articles/did-pipeline-carbon-storage-plans-231246951.html",
+      "title": "Kosmos Energy (KOS) Stock Faces Mixed Analyst Target Changes As Fair Value Edges Lower",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kosmos-energy-kos-stock-faces-001002809.html",
       "publisher": "Simply Wall St.",
-      "date": "2026-12-29T23:12:46",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/cdadae800d691074bea5587f34f15a32.jpg"
+      "date": "2026-12-31T00:10:02",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/04f4d884213644d02409dfe16895b12d.jpg"
     },
     {
-      "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-      "link": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html",
-      "publisher": "Oilprice.com",
-      "date": "2026-12-29T23:00:00",
-      "thumbnail": "https://media.zenfs.com/en/oilprice.com/a6366d64a3705aad0df7ee9f592d7811.jpg_up.jpg"
+      "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-rise-trouble-returns-221700913.html",
+      "publisher": "TheStreet",
+      "date": "2026-12-30T22:17:00",
+      "thumbnail": "https://media.zenfs.com/en/thestreet_881/b32c128516332e024844f16cec557104.jpg"
     },
     {
-      "title": "Oil prices dip despite Gulf tanker attacks",
-      "link": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
-      "publisher": "Reuters",
-      "date": "2026-12-29T22:32:28",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/f87837a5844acf8722ce09be93e2e34e.jpg_up.jpg"
+      "title": "How major US stock indexes fared Wednesday 12/30/2026",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+      "publisher": "Associated Press",
+      "date": "2026-12-30T21:42:25",
+      "thumbnail": ""
     },
     {
-      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-      "link": "https://finance.yahoo.com/energy/articles/analysts-cubas-threat-u-oil-220000955.html",
-      "publisher": "Oilprice.com",
-      "date": "2026-12-29T22:00:00",
-      "thumbnail": "https://media.zenfs.com/en/oilprice.com/1efa634ed110dafad711a610d58f85ea.jpg_up.jpg"
+      "title": "US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212956253.html",
+      "publisher": "MT Newswires",
+      "date": "2026-12-30T21:29:56",
+      "thumbnail": ""
+    },
+    {
+      "title": "TSX Closer: Index Gives Back Prior Session's Gains as Base Metals Lead Declines",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-gives-back-212752341.html",
+      "publisher": "MT Newswires",
+      "date": "2026-12-30T21:27:52",
+      "thumbnail": ""
+    },
+    {
+      "title": "Latest drop in US stocks dims 'Santa Claus rally' hopes",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html",
+      "publisher": "AFP",
+      "date": "2026-12-30T21:24:32",
+      "thumbnail": "https://media.zenfs.com/en/afp.com/8042ed95e70324724e47f79a71b61b42.jpg_up.jpg"
     }
   ],
   "GOLD": [
     {
-      "title": "Gold holds losses as investors await Fed minutes amid rate-hike concerns",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-losses-investors-await-015140402.html",
+      "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-4th-monthly-loss-023556242.html",
       "publisher": "Investing.com",
-      "date": "2026-12-30T01:51:40",
+      "date": "2026-12-31T02:35:56",
       "thumbnail": ""
     },
     {
-      "title": "Gold Faces Worst Year Since 2013 — Mohamed El-Erian Calls It ‘Attractive’ As History Hints At A 2027 Comeback",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-faces-worst-since-2013-012840970.html",
-      "publisher": "Stocktwits",
-      "date": "2026-12-30T01:28:40",
-      "thumbnail": "https://media.zenfs.com/en/stocktwits_383/274d994305a09716de0dbfcfeddadd43_up.jpg"
+      "title": "Eldorado Gold (TSX:ELD) Stock Gets Fair Value Trim As Analysts Turn More Measured",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eldorado-gold-tsx-eld-stock-011040998.html",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-31T01:10:40",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg"
     },
     {
-      "title": "Gold Could See a $5 Billion Buying Spree in January. Will It End the Crash?",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-could-see-5-billion-012806249.html",
-      "publisher": "BeInCrypto",
-      "date": "2026-12-30T01:28:06",
-      "thumbnail": "https://media.zenfs.com/en/beincrypto_us_662/5d9df91e7007bd45d8e0cb1d12353179.png"
-    },
-    {
-      "title": "Agnico Eagle's Calmer Year Still Spans $110 To $268",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/agnico-eagles-calmer-still-spans-235318060.html",
-      "publisher": "Trefis",
-      "date": "2026-12-29T23:53:18",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/0f23c72b7307cf6e599013c12bc05b02.jpg"
-    },
-    {
-      "title": "His Father Paid About $8,411 for 15 Gold Coins in 2006 and Hid Them in a Hollowed-Out Book. His 67-Year-Old Son Found Them Worth $54,551, and One Coin Covers a Year of Medicare Part B",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/father-paid-8-411-15-234100045.html",
+      "title": "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/mechanic-bought-one-gold-coin-235200266.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-29T23:41:00",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/e1842e99dfd5357b51cfbbec33d0cb38.jpg"
+      "date": "2026-12-30T23:52:00",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/4ea27eda4bad860cdeef70eeda7cca48.jpg"
     },
     {
-      "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html",
+      "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-223528878.html",
       "publisher": "Motley Fool",
-      "date": "2026-12-29T23:40:08",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/4ff03e4080fabea5a54ea1f0d4bb8970.jpg"
+      "date": "2026-12-30T22:35:28",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/6d8045fbd8b65fef060c219e58ba5b7c.jpg"
     },
     {
-      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-decline-treasury-yields-233232664.html",
-      "publisher": "Bloomberg",
-      "date": "2026-12-29T23:32:32",
-      "thumbnail": "https://media.zenfs.com/en/bloomberg_holding_pen_162/391c4fc879e2bf8c896750fed2990b21.jpg"
+      "title": "Osisko Gold Restarts Mine Construction Following Provincial Authorization",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/osisko-gold-restarts-mine-construction-222642224.html",
+      "publisher": "MT Newswires",
+      "date": "2026-12-30T22:26:42",
+      "thumbnail": ""
     },
     {
-      "title": "Plato Gold Corp. (TSX-V: PGC) Closes Critical-Mineral Flow-Through Private Placement Raising C$645,000",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/plato-gold-corp-tsx-v-231638022.html",
-      "publisher": "CanadianMarkets.news",
-      "date": "2026-12-29T23:16:38",
-      "thumbnail": "https://media.zenfs.com/en/canadianmarkets_news_431/0cd4da7e6b56f7f716e03376fbf91c3b.jpg"
+      "title": "Patagonia Gold Increases Cantomi Loan Limit to $65 Million, Extends Maturity",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/patagonia-gold-increases-cantomi-loan-222331883.html",
+      "publisher": "MT Newswires",
+      "date": "2026-12-30T22:23:31",
+      "thumbnail": ""
     },
     {
-      "title": "Plato Gold Corp. Confirms Completion of $645,000 Critical-Mineral Flow-Through Private Placement",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/plato-gold-corp-confirms-completion-231600970.html",
+      "title": "Borealis Reports Q1 Fiscal 2027 Financial and Operating Results",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/borealis-reports-q1-fiscal-2027-222100520.html",
+      "publisher": "TMX Newsfile",
+      "date": "2026-12-30T22:21:00",
+      "thumbnail": "https://media.zenfs.com/en/newsfile_64/59abc11714c97b159970ba0d14a93cec.jpg"
+    },
+    {
+      "title": "Patagonia Gold Announces Increase to Loan Facility, Extension of Maturity Date and Capitalization of Interest",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/patagonia-gold-announces-increase-loan-220000233.html",
       "publisher": "GlobeNewswire",
-      "date": "2026-12-29T23:16:00",
-      "thumbnail": "https://media.zenfs.com/en/globenewswire.com/6998b62356f2a7b3823a06c04d61deeb.jpg"
+      "date": "2026-12-30T22:00:00",
+      "thumbnail": "https://media.zenfs.com/en/globenewswire.com/7f4600140d2fde1c9ec0fe7d19d57fb5.jpg_up.jpg"
     },
     {
-      "title": "Taurus Gold Corp. (CSE:TAUR) Files Listing Statement for Change of Business to Quantum Technologies",
-      "link": "https://finance.yahoo.com/technology/ai/articles/taurus-gold-corp-cse-taur-230200683.html",
-      "publisher": "CanadianMarkets.news",
-      "date": "2026-12-29T23:02:00",
-      "thumbnail": "https://media.zenfs.com/en/canadianmarkets_news_431/da1c36b5f816e8c907b821d6f5b86c27.jpg"
+      "title": "Osisko Gold Announces Resumption of MSC Construction Activities at the Cariboo Gold Project",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/osisko-gold-announces-resumption-msc-220000098.html",
+      "publisher": "GlobeNewswire",
+      "date": "2026-12-30T22:00:00",
+      "thumbnail": "https://media.zenfs.com/en/globenewswire.com/906b7e547176e87e80bfd3d46f5c9e0a.png_up.jpg"
+    },
+    {
+      "title": "Artemis Gold Appoints Haley Mayers as Vice President, Investor Relations",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/artemis-gold-appoints-haley-mayers-220000093.html",
+      "publisher": "CNW Group",
+      "date": "2026-12-30T22:00:00",
+      "thumbnail": "https://media.zenfs.com/en/cnwgroup.com/911978449f94ca0c18be6776cc79bcf9.jpg"
     }
   ],
   "NEM": [
+    {
+      "title": "How Bad Would Failed Panama Talks Be For Franco-Nevada Stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bad-failed-panama-talks-franco-005327530.html",
+      "publisher": "Trefis",
+      "date": "2026-12-31T00:53:27",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/750ed355454e6e1334730b4308b85240.jpg"
+    },
+    {
+      "title": "Newmont vs. AppLovin: Gold-Miner Hedge vs. Whale 13F Darling—Pick Your 2027 Shock Absorber",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-vs-applovin-gold-miner-134537239.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2026-12-30T13:45:37",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/404fda53920264a87aadce0d4787bc88"
+    },
     {
       "title": "Newmont Corporation (NEM) Falls More Steeply Than Broader Market: What Investors Need to Know",
       "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-corporation-nem-falls-more-215004229.html",
@@ -343,20 +343,6 @@ var NEWS_DATA = {
       "publisher": "Simply Wall St.",
       "date": "2026-12-24T19:13:20",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/3c92873a0cb2d291be8fc4410fccde43.jpg"
-    },
-    {
-      "title": "Can a Gold Mining Stock Pay a Retiree’s Bills?",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-mining-stock-pay-retiree-150052040.html",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-24T15:00:52",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/cc482095c236db1f51575655031366e6.jpg"
-    },
-    {
-      "title": "Is Southern Copper Stock Paying You Enough For The Swings?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-stock-paying-enough-142011245.html",
-      "publisher": "Trefis",
-      "date": "2026-12-23T14:20:11",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/c26e426b53b039b88a36a3f022e4a47c.jpg"
     }
   ]
 };
