@@ -1,74 +1,74 @@
 var NEWS_DATA = {
   "SPY": [
     {
-      "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
-      "link": "https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html",
-      "publisher": "Trefis",
-      "date": "2026-12-31T20:15:06",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/7c151cac94c08a74e34902da8c68a776.jpg"
-    },
-    {
-      "title": "AI Boom Or Bust? Plan $1 Million For Both",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-bust-plan-1-201024534.html",
-      "publisher": "Trefis",
-      "date": "2026-12-31T20:10:24",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/630e2d92b38183f8efda3ce6d3458641.jpg"
-    },
-    {
-      "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/growth-may-slow-p-500-200512682.html",
-      "publisher": "Trefis",
-      "date": "2026-12-31T20:05:12",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/52d97fecf5aa5392b18fea2e575d7c65.jpg"
-    },
-    {
-      "title": "How the Mag 7 became the Lag 7 in 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
-      "publisher": "Investing.com",
-      "date": "2026-12-31T20:00:52",
-      "thumbnail": ""
-    },
-    {
-      "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
-      "link": "https://finance.yahoo.com/economy/articles/20-home-alone-era-groceries-200007211.html",
-      "publisher": "Trefis",
-      "date": "2026-12-31T20:00:07",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/2b4b63e49ef11f24c23518723666d661.jpg"
-    },
-    {
-      "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html",
-      "publisher": "Investing.com",
-      "date": "2026-12-31T19:26:05",
-      "thumbnail": ""
-    },
-    {
-      "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
-      "publisher": "TipRanks",
-      "date": "2026-12-31T19:06:49",
-      "thumbnail": "https://media.zenfs.com/en/tipranks_452/40a6154efdff7c90f0038699e458393a.png"
-    },
-    {
-      "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/boring-dollar-fund-beat-p-180224454.html",
+      "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/laugh-shoes-want-1-000-215540221.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-31T18:02:24",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9230c2dbc692169c24d86e4244ab2b4e.jpg"
+      "date": "2027-01-01T21:55:40",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/8fe80f619680863ddf6247c2dea4c484.jpg"
     },
     {
-      "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fed-now-lists-ai-spending-173207448.html",
+      "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pull-w-2s-1-000-213345189.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-31T17:32:07",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/1b3ee84df6d7bafbb34c05c42726308e.jpg"
+      "date": "2027-01-01T21:33:45",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/f4132623f37f6db7f54db8f15a801bda.jpg"
     },
     {
-      "title": "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cryptocurrency-151424784.html",
+      "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/safe-treasury-bonds-lost-more-180245285.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-31T15:14:24",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9146e3b63cdb531af6de57bedf8b1318.jpg"
+      "date": "2027-01-01T18:02:45",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/021179df109ea5b8462a4a52242b9f2c"
+    },
+    {
+      "title": "Five Brothers’ College Fund Was 20,000 Beanie Babies. Their Dad Spent About $100,000 on Them. Years After the Crash, They Were Still in the Garage",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/five-brothers-college-fund-20-175309839.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T17:53:09",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/6054a0c0644da9a0e902b900ac6e1714.jpg"
+    },
+    {
+      "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ten-winning-years-row-turned-170102274.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T17:01:02",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9fec819aa20ef9e5ca12ffbeabcc0431.jpg"
+    },
+    {
+      "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/now-time-invest-p-500-155002232.html",
+      "publisher": "Motley Fool",
+      "date": "2027-01-01T15:50:02",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/22e8c34d959091cf952f5555b7426534.jpg"
+    },
+    {
+      "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-beating-p-500-151244714.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T15:12:44",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/f8c58c8d5a39438841ac6f4e3a21ef24.jpg"
+    },
+    {
+      "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-9-3-times-forward-143714218.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T14:37:14",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/c887d9425991cbc77a3ca55db7128303.jpg"
+    },
+    {
+      "title": "Warren Buffett’s Simple Investing Bet Returned 125.8%. 1 of Wall Street’s Handpicked Funds Managed Just 2.8%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-simple-investing-bet-140316463.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T14:03:16",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/fca14f02997537babfb58727347a530d.jpg"
+    },
+    {
+      "title": "Stocks Rose Four Years Running. Should You Sell Some?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rose-four-years-running-132519392.html",
+      "publisher": "Trefis",
+      "date": "2027-01-01T13:25:19",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/910c7ce0ab47ef889fed24e20c267a66.jpg"
     }
   ],
   "BTCUSD": [
@@ -145,146 +145,146 @@ var NEWS_DATA = {
   ],
   "CLF": [
     {
-      "title": "Markets are closed in Asia, set to reopen next week for the new year",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/markets-closed-asia-set-reopen-030235213.html",
-      "publisher": "Associated Press",
-      "date": "2027-01-01T03:02:35",
-      "thumbnail": "https://media.zenfs.com/en/ap.org/186e548b5e33a929f722f69638623409.jpg"
+      "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+      "link": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+      "publisher": "Yahoo Finance",
+      "date": "2027-01-02T02:09:37",
+      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/2027-01/b5545bba-1132-4eaf-abf9-00f767013c6d"
     },
     {
-      "title": "Why JetBlue Stock Dived by Almost 14% Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-jetblue-stock-dived-almost-013035484.html",
-      "publisher": "Motley Fool",
-      "date": "2027-01-01T01:30:35",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/5f0113c5108a81b794501196d6d356cc.jpg"
-    },
-    {
-      "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
-      "link": "https://finance.yahoo.com/energy/articles/libya-oil-revival-faces-crisis-000000404.html",
-      "publisher": "Oilprice.com",
-      "date": "2027-01-01T00:00:00",
-      "thumbnail": "https://media.zenfs.com/en/oilprice.com/867d656296a34b67c220fe1c7fa0e81d.jpg"
-    },
-    {
-      "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-231946687.html",
-      "publisher": "Motley Fool",
-      "date": "2026-12-31T23:19:46",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/d6bc6767509013309f39ed1f4cbea485.jpg"
-    },
-    {
-      "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-31-221404885.html",
-      "publisher": "Motley Fool",
-      "date": "2026-12-31T22:14:04",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/3d326d0fb0802cad35c4e7fe8a731430.jpg"
-    },
-    {
-      "title": "Shipping Route Disruptions Might Change The Case For Investing In Nordic American Tankers Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/shipping-route-disruptions-might-change-220546344.html",
+      "title": "How Investors Are Reacting To Cenovus Energy Stock (TSX:CVE) Record Production Outlook",
+      "link": "https://finance.yahoo.com/energy/articles/investors-reacting-cenovus-energy-stock-001114771.html",
       "publisher": "Simply Wall St.",
-      "date": "2026-12-31T22:05:46",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/67885479098ef92882ca7baf0fcdb08a.jpg"
+      "date": "2027-01-02T00:11:14",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/25c01c1899f8df2769ffa3cbc571f514.jpg"
     },
     {
-      "title": "Update: Equities Fall on Last Day of 2026 as Oil Jumps",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-last-day-2026-215643824.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-31T21:56:43",
-      "thumbnail": "https://media.zenfs.com/en/mt_newswires_premium_news_706/2475a8618428bf41d7b045240805a142.jpg_up.jpg"
-    },
-    {
-      "title": "Jobs data could provide early 2027 jolt for US stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jobs-data-could-early-2027-110133448.html",
-      "publisher": "Reuters",
-      "date": "2026-12-31T21:52:28",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/f0463d851bc4b9b18e485e63f0a3caef.jpg_up.jpg"
-    },
-    {
-      "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html",
+      "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
       "publisher": "Motley Fool",
-      "date": "2026-12-31T21:49:41",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/23656426607f9c463cf6fc3749fc06b6.jpg"
+      "date": "2027-01-01T22:05:09",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/954af8ee27a005cd676761651768b149.png"
     },
     {
-      "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
-      "publisher": "AFP",
-      "date": "2026-12-31T21:47:44",
-      "thumbnail": "https://media.zenfs.com/en/afp.com/5db7541d52831877c65d1ec7884e1c52.jpg_up.jpg"
+      "title": "What Bharat Petroleum (NSEI:BPCL) Bears Saw Before The Fall",
+      "link": "https://finance.yahoo.com/energy/articles/bharat-petroleum-nsei-bpcl-bears-210709654.html",
+      "publisher": "Simply Wall St.",
+      "date": "2027-01-01T21:07:09",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/145dc6175435ab190da5675afb44a2b3.jpg"
+    },
+    {
+      "title": "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-just-had-worst-since-204306145.html",
+      "publisher": "Motley Fool",
+      "date": "2027-01-01T20:43:06",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/9296ae6a726c77890d05a963e414983d.jpg"
+    },
+    {
+      "title": "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns",
+      "link": "https://finance.yahoo.com/energy/articles/3-oil-stocks-retail-investors-160641448.html",
+      "publisher": "Simply Wall St.",
+      "date": "2027-01-01T16:06:41",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/f944da040d1a47f679c513deb1c42d61.jpg"
+    },
+    {
+      "title": "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/schd-just-gave-smallest-raise-160301014.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T16:03:01",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/bf5d73384cf337ea20f6db623f250d90.jpg"
+    },
+    {
+      "title": "He Sells His Ranch at 65 but Keeps the Oil Rights. Crude Jumps 40%, the Royalties Pour In, and Social Security Treats Him Like He’s Broke",
+      "link": "https://finance.yahoo.com/energy/articles/sells-ranch-65-keeps-oil-151127062.html",
+      "publisher": "24/7 Wall St.",
+      "date": "2027-01-01T15:11:27",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/13ee193de4b0ee51bd43f4ed17217844.jpg"
+    },
+    {
+      "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
+      "link": "https://finance.yahoo.com/energy/articles/oil-ends-2026-little-stock-142035915.html",
+      "publisher": "TIKR",
+      "date": "2027-01-01T14:20:35",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/5b48c4a3badc3f76a627bb980753a807"
+    },
+    {
+      "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?",
+      "link": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html",
+      "publisher": "Simply Wall St.",
+      "date": "2027-01-01T14:09:06",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1ea5b1d9f0560070bd8a3f6e95339b25.jpg"
     }
   ],
   "GOLD": [
     {
-      "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/peter-schiff-tells-bitcoin-holders-030000265.html",
-      "publisher": "BeInCrypto",
-      "date": "2027-01-01T03:00:00",
-      "thumbnail": "https://media.zenfs.com/en/beincrypto_us_662/963e366eefda26649e76c1c042d9471f.jpg"
-    },
-    {
-      "title": "Alamos Gold (TSX:AGI) Stock May Be Underpriced After Share Buyback Renewal",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alamos-gold-tsx-agi-stock-011020523.html",
-      "publisher": "Simply Wall St.",
-      "date": "2027-01-01T01:10:20",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg"
-    },
-    {
-      "title": "Equinox Gold (TSX:EQX) Stock Looks About Right Despite Its 111% Run",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equinox-gold-tsx-eqx-stock-010946359.html",
-      "publisher": "Simply Wall St.",
-      "date": "2027-01-01T01:09:46",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg"
-    },
-    {
-      "title": "Why Hycroft Mining Stock Eked out a Gain on Thursday",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-hycroft-mining-stock-eked-010815436.html",
-      "publisher": "Motley Fool",
-      "date": "2027-01-01T01:08:15",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/14b2916cfe1229ac64252457334bae28.jpg"
-    },
-    {
-      "title": "Seabridge Gold Provides Update on KSM Joint Venture Process and Loan maturing on December 31, 2026 extended to January 31, 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-provides-ksm-joint-010100764.html",
-      "publisher": "TMX Newsfile",
-      "date": "2027-01-01T01:01:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/37a8df99eecf6b3855d5ef9acd70a10d.jpg"
-    },
-    {
-      "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/53-old-bought-80-000-233900636.html",
+      "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/her-brother-paid-34-000-234700041.html",
       "publisher": "24/7 Wall St.",
-      "date": "2026-12-31T23:39:00",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/2a1cef1038f57f03d58d3eb6eb81a19a.jpg"
+      "date": "2027-01-01T23:47:00",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/d3b779671967e0c5ca8f7a171575d3d8.jpg"
     },
     {
-      "title": "Cabral Gold Announces Filing of NI 43-101 Mineral Resource Estimate Technical Report for the Cuiú Cuiú Gold Project",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/cabral-gold-announces-filing-ni-223700773.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-31T22:37:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/48a4efc4c6cdcc041e4183fe7074eb42.jpg"
+      "title": "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-just-had-worst-since-204306145.html",
+      "publisher": "Motley Fool",
+      "date": "2027-01-01T20:43:06",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/9296ae6a726c77890d05a963e414983d.jpg"
     },
     {
-      "title": "Big Gold Closes First Tranche of Non-Brokered Private Placement",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/big-gold-closes-first-tranche-223000215.html",
-      "publisher": "TMX Newsfile",
-      "date": "2026-12-31T22:30:00",
-      "thumbnail": "https://media.zenfs.com/en/newsfile_64/7b34ce79be9caf7f80c1f4374786b2ae.jpg"
+      "title": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-had-terrible-2026-rebound-193502792.html",
+      "publisher": "Motley Fool",
+      "date": "2027-01-01T19:35:02",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/29791dd25389b6aa14c268114bc56a9e.jpg"
     },
     {
-      "title": "Lundin Gold Share Capital and Voting Rights Update",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lundin-gold-share-capital-voting-220000378.html",
-      "publisher": "CNW Group",
-      "date": "2026-12-31T22:00:00",
-      "thumbnail": "https://media.zenfs.com/en/cnwgroup.com/9d26c297936cb3c45c32d72a96503907.jpg"
+      "title": "Glitter Bug Gold Buyers Enters 2027 Following More Than $10 Million in Precious Metals Acquisitions Across Orange County",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/glitter-bug-gold-buyers-enters-150000778.html",
+      "publisher": "GlobeNewswire",
+      "date": "2027-01-01T15:00:00",
+      "thumbnail": "https://media.zenfs.com/en/globenewswire.com/251ae819703540cbc50dadfd14a6a895.png"
     },
     {
-      "title": "Visionary Copper and Gold Mines Raises CA$2.2 Million in Private Placement",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/visionary-copper-gold-mines-raises-215339627.html",
-      "publisher": "MT Newswires",
-      "date": "2026-12-31T21:53:39",
-      "thumbnail": ""
+      "title": "Your Iamgold Shares Are A Bet On $4,000 Gold",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/iamgold-shares-bet-4-000-125017871.html",
+      "publisher": "Trefis",
+      "date": "2027-01-01T12:50:17",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/d4779f18d1c648f94b9639518422b25f.jpg"
+    },
+    {
+      "title": "UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/ubs-maintains-5-000-gold-110232779.html",
+      "publisher": "InvestorsHub",
+      "date": "2027-01-01T11:02:32",
+      "thumbnail": "https://media.zenfs.com/en/investorshub_458/47a740110df15a80351321592fa913ca.jpg"
+    },
+    {
+      "title": "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback?",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/mysterious-crypto-whale-scoops-4-104504508.html",
+      "publisher": "Benzinga",
+      "date": "2027-01-01T10:45:04",
+      "thumbnail": "https://media.zenfs.com/en/benzinga_79/f18d2b0b0acbc6e47a57ca3596693fc4.jpg"
+    },
+    {
+      "title": "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/tokenized-gold-buyers-stay-2027-103658870.html",
+      "publisher": "BeInCrypto",
+      "date": "2027-01-01T10:36:58",
+      "thumbnail": "https://media.zenfs.com/en/beincrypto_us_662/4083a8bfa54802477ae864d889c16892.png"
+    },
+    {
+      "title": "Is Franco Nevada (TSX:FNV) Undervalued After Gold Volatility And Project Risk Concerns?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/franco-nevada-tsx-fnv-undervalued-091009278.html",
+      "publisher": "Simply Wall St.",
+      "date": "2027-01-01T09:10:09",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/458559082245f3e3e142761485ce89d1.jpg"
+    },
+    {
+      "title": "January effect: Could gold and copper lead markets higher in 2027?",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/january-effect-could-gold-copper-080832756.html",
+      "publisher": "Euronews",
+      "date": "2027-01-01T08:08:32",
+      "thumbnail": "https://media.zenfs.com/en/euronews_us_articles_576/856b9b25ebb367395f1f00f1299927a5.jpg_up.jpg"
     }
   ],
   "NEM": [
